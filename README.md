@@ -1,8 +1,4 @@
-https://github.com/dk4time/sist-springboot-28
 
-
-[ProjectAssignmentTrackingSystem_CollectionDiagram.zip](https://github.com/user-attachments/files/35971490/ProjectAssignmentTrackingSystem_CollectionDiagram.zip)
-[project_assignment_tracking_system_collections_diagram.md](https://github.com/user-attachments/files/36196107/project_assignment_tracking_system_collections_diagram.md)
 # Collections and Relations (FSD-33: Project Assignment Tracking System)
 
 The **Project Assignment Tracking System (FSD-33)** stores its persistent data across **4 collections** (3 core collections and 1 optional audit log collection). This document outlines each collection's schema, indexing strategy, cardinality relations, and the denormalization decisions made to enforce strict non-overlapping developer timelines.
