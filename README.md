@@ -43,7 +43,6 @@ Each collection serves a distinct responsibility in enforcing Role-Based Access 
 
 ![FSD-33: Project Assignment Tracking System — Database Collection Schema](ProjectAssignmentTrackingSystem_CollectionDiagram.svg)
 
-The picture above is the file [ProjectAssignmentTrackingSystem_CollectionDiagram.svg](ProjectAssignmentTrackingSystem_CollectionDiagram.svg) next to this page. Open it on its own and zoom in to read the field names; it works in any browser or image viewer.
 
 ## Every relation, one row each
 
