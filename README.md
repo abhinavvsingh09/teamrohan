@@ -38,6 +38,9 @@ Each collection serves a distinct responsibility in enforcing Role-Based Access 
   * `FK` = Foreign Key Reference (`ObjectId` pointing to `users._id` or `projects._id`)
   * `IDX` = Query / Compound Index (`role`, `startDate`, `endDate`, and compound developer timeline index)
 
+![Uploading 33 collection diagram.svg…]()
+<img width="1320" height="820" alt="Code_Generated_Image" src="https://github.com/user-attachments/assets/3d246193-8eb2-4212-b082-5887748ceb73" />
+
 ![FSD-33: Project Assignment Tracking System — Database Collection Schema](ProjectAssignmentTrackingSystem_CollectionDiagram.svg)
 
 The picture above is the file [ProjectAssignmentTrackingSystem_CollectionDiagram.svg](ProjectAssignmentTrackingSystem_CollectionDiagram.svg) next to this page. Open it on its own and zoom in to read the field names; it works in any browser or image viewer.
