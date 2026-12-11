@@ -80,8 +80,7 @@ const conflict = await db.assignments.findOne({
 });
 
 if (conflict) {
-  // Reject request with HTTP 409 Conflict
-  // Optionally log action: "CONFLICT_REJECTED" in assignment_logs
+  
 }
 ```
 
